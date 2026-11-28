@@ -1,0 +1,528 @@
+{
+ "updated": "2026-11-03T15:36:48+03:00",
+ "currency": "JD",
+ "tax_note": "Prices exclude 8% sales tax · الأسعار لا تشمل ضريبة المبيعات 8%",
+ "handle": "@dejabrewjo",
+ "screens": {
+  "abdoun-55": {
+   "name": "Abdoun 55\" — Menu",
+   "mode": "menu",
+   "branch": "Abdoun"
+  },
+  "abdoun-65": {
+   "name": "Abdoun 65\" — Reels",
+   "mode": "reels",
+   "branch": "Abdoun"
+  }
+ },
+ "menu": {
+  "rotate_seconds": 14,
+  "breakfast_until": "13:30",
+  "breakfast_from": "07:00",
+  "pages": [
+   {
+    "id": "hot",
+    "title": "Hot Coffee",
+    "ar": "قهوة ساخنة",
+    "photo": "img/pages/hot.jpg",
+    "note": "Small · Medium"
+   },
+   {
+    "id": "hot2",
+    "title": "Tea, Matcha & Chocolate",
+    "ar": "شاي وماتشا وشوكولاتة",
+    "photo": "img/pages/hot2.jpg",
+    "note": "Small · Medium"
+   },
+   {
+    "id": "cold",
+    "title": "Iced Coffee",
+    "ar": "قهوة مثلجة",
+    "photo": "img/pages/cold.jpg"
+   },
+   {
+    "id": "cold2",
+    "title": "Iced Drinks & Fresh Juices",
+    "ar": "مشروبات باردة وعصائر طازجة",
+    "photo": "img/pages/cold2.jpg"
+   },
+   {
+    "id": "shakes",
+    "title": "Shakes & Smoothies",
+    "ar": "ميلك شيك وسموذي",
+    "photo": "img/pages/shakes.jpg",
+    "with_extras": true
+   },
+   {
+    "id": "desserts",
+    "title": "Desserts",
+    "ar": "الحلويات",
+    "photo": "img/pages/desserts.jpg"
+   },
+   {
+    "id": "bakes",
+    "title": "Cakes, Bakes & Cookies",
+    "ar": "كيك ومخبوزات وكوكيز",
+    "photo": "img/pages/bakes.jpg"
+   },
+   {
+    "id": "breakfast",
+    "title": "Breakfast",
+    "ar": "الفطور",
+    "photo": "img/pages/breakfast.jpg",
+    "note": "7:00 AM – 1:30 PM · last order 1:30"
+   },
+   {
+    "id": "food",
+    "title": "Sandwiches & Salads",
+    "ar": "سندويشات وسلطات",
+    "photo": "img/pages/food.jpg"
+   }
+  ],
+  "qr": {
+   "img": "img/qr-menu.svg",
+   "label": "Full menu",
+   "ar": "القائمة الكاملة"
+  }
+ },
+ "sections": {
+  "hot": [
+   {
+    "n": "Espresso",
+    "p": 2.69,
+    "img": "img/items/espresso.jpg"
+   },
+   {
+    "n": "Lungo",
+    "p": 2.78,
+    "img": "img/items/lungo.jpg"
+   },
+   {
+    "n": "Espresso Macchiato",
+    "p": 3.01
+   },
+   {
+    "n": "Cortado",
+    "p": 3.24,
+    "img": "img/items/cortado.jpg"
+   },
+   {
+    "n": "Flat White",
+    "p": 3.24,
+    "img": "img/items/flat-white.jpg"
+   },
+   {
+    "n": "Americano",
+    "p": "3.01 · 3.47",
+    "img": "img/items/americano.jpg"
+   },
+   {
+    "n": "Filtered Coffee",
+    "p": "3.01 · 3.47",
+    "img": "img/items/filtered-coffee.jpg"
+   },
+   {
+    "n": "Cappuccino",
+    "p": "3.47 · 3.94",
+    "img": "img/items/cappuccino.jpg"
+   },
+   {
+    "n": "Latte",
+    "p": "3.47 · 3.94",
+    "img": "img/items/latte.jpg"
+   },
+   {
+    "n": "Spanish Latte",
+    "p": "3.94 · 4.40",
+    "tag": "Signature",
+    "img": "img/items/spanish-latte.jpg"
+   },
+   {
+    "n": "Caramel Macchiato",
+    "p": "4.03 · 4.49",
+    "img": "img/items/caramel-macchiato.jpg"
+   },
+   {
+    "n": "Mocha",
+    "p": "3.94 · 4.40",
+    "d": "Dark · White · Mix",
+    "img": "img/items/mocha.jpg"
+   },
+   {
+    "n": "Manual Brew",
+    "p": 3.47,
+    "d": "V60 · Chemex · Syphon · AeroPress · French press · Fellow",
+    "img": "img/items/manual-brew.jpg"
+   },
+   {
+    "n": "Turkish Coffee",
+    "p": "2.08 · 2.55",
+    "d": "Single · Double"
+   }
+  ],
+  "hot2": [
+   {
+    "n": "Matcha Latte",
+    "p": "3.94 · 4.40",
+    "img": "img/items/matcha-latte.jpg"
+   },
+   {
+    "n": "Chai Latte",
+    "p": "3.47 · 3.94",
+    "img": "img/items/chai-latte.jpg"
+   },
+   {
+    "n": "Hot Chocolate",
+    "p": "3.47 · 3.94",
+    "img": "img/items/hot-chocolate.jpg"
+   },
+   {
+    "n": "Tea",
+    "p": 3.01,
+    "d": "Earl Grey · Green Jasmine · Digestive Green · Herbal Red Heaven",
+    "img": "img/items/tea.jpg"
+   },
+   {
+    "n": "Affogato",
+    "p": 3.47
+   }
+  ],
+  "cold": [
+   {
+    "n": "Iced Americano",
+    "p": 3.01,
+    "img": "img/items/iced-americano.jpg"
+   },
+   {
+    "n": "Iced Flat White",
+    "p": 3.24,
+    "img": "img/items/iced-flat-white.jpg"
+   },
+   {
+    "n": "Iced Latte",
+    "p": 3.7,
+    "img": "img/items/iced-latte.jpg"
+   },
+   {
+    "n": "Espresso Tonic",
+    "p": 3.47,
+    "img": "img/items/espresso-tonic.jpg"
+   },
+   {
+    "n": "Iced Spanish Latte",
+    "p": 4.17,
+    "tag": "Signature",
+    "img": "img/items/iced-spanish-latte.jpg"
+   },
+   {
+    "n": "Iced Caramel Macchiato",
+    "p": 4.49,
+    "img": "img/items/iced-caramel-macchiato.jpg"
+   },
+   {
+    "n": "Iced Mocha",
+    "p": 4.17,
+    "d": "Dark · White · Mix",
+    "img": "img/items/iced-mocha.jpg"
+   },
+   {
+    "n": "Coffee Frappe",
+    "p": 4.4
+   },
+   {
+    "n": "Cold Brew",
+    "p": 4.44,
+    "img": "img/items/cold-brew.jpg"
+   },
+   {
+    "n": "Instant Cold Brew",
+    "p": 3.47,
+    "img": "img/items/instant-cold-brew.jpg"
+   }
+  ],
+  "cold2": [
+   {
+    "n": "Iced Matcha",
+    "p": 4.17,
+    "img": "img/items/iced-matcha.jpg"
+   },
+   {
+    "n": "Blended Matcha",
+    "p": 4.4,
+    "img": "img/items/blended-matcha.jpg"
+   },
+   {
+    "n": "Iced Tea",
+    "p": 3.47,
+    "d": "Peach · Cherry · Raspberry · Passion fruit lemon · Sugar-free options",
+    "img": "img/items/iced-tea.jpg"
+   },
+   {
+    "n": "Chocolate Forest",
+    "p": 4.17
+   },
+   {
+    "n": "Fresh Orange Juice",
+    "p": 3.47,
+    "img": "img/items/fresh-orange-juice.jpg"
+   },
+   {
+    "n": "Fresh Pomegranate",
+    "p": 3.94
+   },
+   {
+    "n": "Strawberry Juice",
+    "p": 4.4
+   },
+   {
+    "n": "Fresh Mango Juice",
+    "p": 4.4
+   }
+  ],
+  "shakes": [
+   {
+    "n": "Milkshakes",
+    "p": 4.4,
+    "d": "Mango · Strawberry · Peach · Passion fruit",
+    "img": "img/items/milkshakes.jpg"
+   },
+   {
+    "n": "White Salted Caramel Shake",
+    "p": 4.17,
+    "img": "img/items/white-salted-caramel-shake.jpg"
+   },
+   {
+    "n": "Ice Cream Shakes",
+    "p": 3.94,
+    "d": "Chocolate Forest · Vanilla · Caramel · Hazelnut · Chocolate",
+    "img": "img/items/ice-cream-shakes.jpg"
+   },
+   {
+    "n": "Smoothies",
+    "p": 3.94,
+    "d": "Mango · Passion fruit · Mango & passion · Peach · Peach & raspberry · Strawberry"
+   },
+   {
+    "n": "Soft Serve Ice Cream",
+    "p": 2.78,
+    "d": "Vanilla · Chocolate · Strawberry · Mango · Mix",
+    "img": "img/items/soft-serve-ice-cream.jpg"
+   }
+  ],
+  "extras": [
+   {
+    "n": "Flavour · Honey",
+    "p": 0.46
+   },
+   {
+    "n": "Extra milk · Extra shot",
+    "p": 0.69
+   },
+   {
+    "n": "Extra ice cream",
+    "p": 0.69
+   },
+   {
+    "n": "Alternative milk",
+    "p": 0.69
+   }
+  ],
+  "desserts": [
+   {
+    "n": "Cheesecake",
+    "p": "3.94 – 4.40",
+    "d": "Mixed berries · Salted caramel · Triple chocolate · San Sebastián · Tropical",
+    "img": "img/items/cheesecake.jpg"
+   },
+   {
+    "n": "Tiramisu",
+    "p": 3.7,
+    "img": "img/items/tiramisu.jpg"
+   },
+   {
+    "n": "Peach Cobbler with Ice Cream",
+    "p": 3.94,
+    "img": "img/items/peach-cobbler-with-ice-cream.jpg"
+   },
+   {
+    "n": "Apple Pie",
+    "p": 3.94,
+    "img": "img/items/apple-pie.jpg"
+   },
+   {
+    "n": "Banana Pudding",
+    "p": 3.47
+   },
+   {
+    "n": "Strawberry Cup",
+    "p": 3.47
+   },
+   {
+    "n": "Lemburry Cup",
+    "p": 3.01
+   },
+   {
+    "n": "Brownies",
+    "p": 3.01,
+    "img": "img/items/brownies.jpg"
+   },
+   {
+    "n": "Lazy Cake",
+    "p": 2.55,
+    "img": "img/items/lazy-cake.jpg"
+   }
+  ],
+  "bakes": [
+   {
+    "n": "Cinnamon Roll",
+    "p": 3.47
+   },
+   {
+    "n": "Whoopie Pie",
+    "p": 3.94,
+    "d": "Pumpkin · Strawberry",
+    "img": "img/items/whoopie-pie.jpg"
+   },
+   {
+    "n": "Strawberry Croissant",
+    "p": 3.47
+   },
+   {
+    "n": "English Cake",
+    "p": 3.01,
+    "d": "Carrot · Lemon poppy seed · Chocolate · Orange",
+    "img": "img/items/english-cake.jpg"
+   },
+   {
+    "n": "Marble Cake",
+    "p": 2.08
+   },
+   {
+    "n": "Cookies",
+    "p": "2.08 – 2.55",
+    "d": "Chocolate chip · Oatmeal · Nutella · Coconut macaroon",
+    "img": "img/items/cookies.jpg"
+   },
+   {
+    "n": "Sugar-Free",
+    "p": "2.55 – 3.01",
+    "d": "Almond butter bar · Granola bar · Snickers bar · Lemon pistachio cheesecake",
+    "img": "img/items/sugar-free.jpg"
+   }
+  ],
+  "breakfast": [
+   {
+    "n": "Egg-Filled Croissant",
+    "p": 6.34,
+    "d": "Butter croissant, scrambled eggs, cheddar",
+    "img": "img/items/egg-filled-croissant.jpg"
+   },
+   {
+    "n": "Smoked Salmon & Poached Egg",
+    "p": 7.41,
+    "img": "img/items/smoked-salmon-poached-egg.jpg"
+   },
+   {
+    "n": "Vegan Avocado & Wild Mushrooms",
+    "p": 5.56,
+    "img": "img/items/vegan-avocado-wild-mushrooms.jpg"
+   },
+   {
+    "n": "Halloumi Avocado Sourdough",
+    "p": 5.09
+   },
+   {
+    "n": "Sourdough Halloumi Pesto",
+    "p": 5.09
+   },
+   {
+    "n": "Eggs Your Way",
+    "p": 3.94,
+    "d": "Scrambled · Fried · Poached",
+    "img": "img/items/eggs-your-way.jpg"
+   },
+   {
+    "n": "Omelette",
+    "p": 3.94,
+    "img": "img/items/omelette.jpg"
+   },
+   {
+    "n": "Belgian Waffles",
+    "p": 3.94,
+    "img": "img/items/belgian-waffles.jpg"
+   },
+   {
+    "n": "Granola Yoghurt Parfait",
+    "p": 3.94,
+    "img": "img/items/granola-yoghurt-parfait.jpg"
+   },
+   {
+    "n": "Chia Parfait",
+    "p": 3.47,
+    "img": "img/items/chia-parfait.jpg"
+   },
+   {
+    "n": "Build Your Own",
+    "p": "from 2.08",
+    "d": "Avocado · Mushroom · Salmon · Beef bacon · Cream cheese · Toast",
+    "img": "img/items/build-your-own.jpg"
+   }
+  ],
+  "food": [
+   {
+    "n": "Smoked Chicken Sandwich",
+    "p": 4.44,
+    "img": "img/items/smoked-chicken-sandwich.jpg"
+   },
+   {
+    "n": "Turkey & Cheese Bagel",
+    "p": 3.94,
+    "img": "img/items/turkey-cheese-bagel.jpg"
+   },
+   {
+    "n": "Pesto Halloumi Sandwich",
+    "p": 3.94
+   },
+   {
+    "n": "Avocado Grilled Halloumi Sandwich",
+    "p": 3.94
+   },
+   {
+    "n": "Tuna Baguette",
+    "p": 3.94
+   },
+   {
+    "n": "Croissant",
+    "p": "1.85 – 3.01",
+    "d": "Plain · Zaatar · Cheese · Nutella · Peanut butter",
+    "img": "img/items/croissant.jpg"
+   },
+   {
+    "n": "Salads",
+    "p": 4.49,
+    "d": "Chicken Caesar · Taco · Crab · Kale · Asian · Keto · Chicken popcorn",
+    "img": "img/items/salads.jpg"
+   }
+  ]
+ },
+ "reels": {
+  "mute": true,
+  "items": [],
+  "idle_photo": "img/idle.jpg",
+  "idle_line": "Specialty coffee, made again and again."
+ },
+ "today": {
+  "on": false,
+  "title": "Today's special",
+  "line": "",
+  "price": ""
+ },
+ "event": {
+  "on": false,
+  "title": "Match Night",
+  "sub": "Champions League · 22:00",
+  "line": "Book your table at the bar",
+  "date": "2026-11-05T22:00:00+03:00",
+  "photo": "img/event.jpg"
+ }
+}
